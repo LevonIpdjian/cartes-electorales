@@ -27,7 +27,7 @@
 # =============================================================================
 
 # ---- PARAMÈTRES : à modifier -------------------------------------------------
-DEPARTEMENT <- "21"     # code du département : "21" Côte-d'Or, "44" Loire-Atlantique, "2A"…
+DEPARTEMENT <- "89"     # code du département : "21" Côte-d'Or, "44" Loire-Atlantique, "2A"…
 CIRCOS      <- NULL     # NULL = toutes les circonscriptions ; ou par ex. c(1, 4)
 SEUIL_BUREAUX <- 5      # communes d'au moins 5 bureaux : une zone par bureau de vote
 # (1 = tout au bureau de vote ; Inf = tout à la commune)

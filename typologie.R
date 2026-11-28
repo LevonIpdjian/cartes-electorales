@@ -1,5 +1,5 @@
 # ---- PARAMÈTRES ------------------------------------------------------------------
-DEPARTEMENT     <- NULL                   # NULL = France entière ; ou par ex. "21"
+DEPARTEMENT     <- "89"                   # NULL = France entière ; ou par ex. "21"
 DOSSIER_DONNEES <- "donnees_elections"    # cache partagé avec le script des cartes
 FICHIER_SORTIE  <- "resultats_par_bureau.csv"
 # ------------------------------------------------------------------------------
@@ -28,8 +28,8 @@ for (f in names(sources)) {
   }
 }
 
-candidats <- open_dataset(chemin("candidats_results.parquet"))
-generaux  <- open_dataset(chemin("general_results.parquet"))
+candidats <- open_dataset(("candidats_results.parquet"))
+generaux  <- open_dataset(("general_results.parquet"))
 
 filtre_dep <- function(ds) {
   if (is.null(DEPARTEMENT)) ds else filter(ds, code_departement == DEPARTEMENT)
@@ -222,7 +222,7 @@ coord <- acp$ind$coord
 
 # 1. Pré-partition k-means en 1000 groupes
 set.seed(1)
-km <- kmeans(coord, centers = 1000, iter.max = 100, algorithm = "MacQueen")
+km <- kmeans(coord, centers = 100, iter.max = 10, algorithm = "MacQueen")
 
 # Centres pondérés par les inscrits et masses des groupes
 m    <- tapply(w, km$cluster, sum)
