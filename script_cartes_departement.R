@@ -1096,7 +1096,7 @@
   accueil <- paste0(
     '<!doctype html><html lang="fr"><head><meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
-    '<title>Cartes électorales par département</title>',
+    '<title>Cartes électorales par département (Carte Magique)</title>',
     '<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;background:#f9f9f7;color:#0b0b0b}',
     'li{margin:8px 0}a{color:#2a78d6;text-decoration:none}span{color:#52514e;font-size:14px}</style></head><body>',
     '<h1>Cartes électorales par département</h1><ul>', paste(liens, collapse = ""), '</ul></body></html>')
